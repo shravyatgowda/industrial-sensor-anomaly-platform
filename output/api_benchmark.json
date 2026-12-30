@@ -1,0 +1,7 @@
+{
+  "requests": 300,
+  "median_ms": 23.5,
+  "p95_ms": 41.8,
+  "max_ms": 220.1,
+  "note": "single client, localhost, 45-minute window per request, 1 CPU container"
+}

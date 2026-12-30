@@ -1,0 +1,13 @@
+sensor,sample_interval_s,unit,valid_min,valid_max
+motor_current,30,A,0.0,120.0
+power_kw,30,kW,0.0,90.0
+vibration_rms,30,mm/s,0.0,25.0
+bearing_temp,60,degC,-10.0,160.0
+motor_temp,60,degC,-10.0,180.0
+discharge_pressure,60,bar,-0.5,20.0
+flow_rate,60,m3/h,0.0,400.0
+suction_pressure,120,bar,-0.5,10.0
+oil_pressure,120,bar,0.0,10.0
+rpm,120,rpm,0.0,3000.0
+valve_position,300,%,0.0,100.0
+ambient_temp,300,degC,-20.0,60.0
